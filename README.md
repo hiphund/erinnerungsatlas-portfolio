@@ -2,7 +2,7 @@
 
 A personal Data Science learning project that reconstructs meaningful travel events from a large, unstructured photo collection. It combines metadata, visual embeddings, lightweight supervised learning and human feedback in a local Streamlit application. The interface is currently in German.
 
-The objective is **not** to rank photos by aesthetic quality. It is to reduce manual organization while preserving the user's control over subjective event boundaries and personal memories.
+The objective is to reduce manual organization while preserving the user's control over subjective event boundaries and personal memories.
 
 ## Quick start (synthetic demo)
 
