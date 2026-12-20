@@ -1,0 +1,9 @@
+# Direct dependencies, pinned to the recorded local Python 3.14.10 environment.
+# This is not a complete transitive lock file.
+numpy==2.5.5
+pandas==3.1.1
+Pillow==13.0.0
+scikit-learn==1.10.0
+joblib==1.6.0
+streamlit==1.67.0
+plotly==6.9.0

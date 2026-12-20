@@ -1,0 +1,30 @@
+# Local data and private artifacts (never publish)
+data/
+/photos/
+/private/
+/exports/
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.npz
+*.npy
+*.joblib
+*.pkl
+*.zip
+review-environment.txt
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python and local tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+.DS_Store
