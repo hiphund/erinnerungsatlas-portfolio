@@ -4,6 +4,27 @@ A personal Data Science learning project that reconstructs meaningful travel eve
 
 The objective is to reduce manual organization while preserving the user's control over subjective event boundaries and personal memories.
 
+## Project highlights
+
+| Metric | Result |
+| :--- | :--- |
+| Real-world dataset | 3,639 photographs |
+| Event boundary classification | 68.8% → 81.3% accuracy |
+| Geographic coverage | 16.7% → 36.1% |
+| Software quality | 22 automated regression tests |
+
+The hybrid classifier improved upon the temporal baseline
+from 11/16 to 13/16 correct predictions on previously
+unreviewed, unambiguous candidates.
+
+GPS reconstruction increased the number of geographically
+located photographs from 606 to 1,312, including estimated
+positions.
+
+These results are exploratory and based on a single private
+trip. Generalization to other trips has not yet been validated.
+The public synthetic demo is separate from the original experiments.
+
 ## Quick start (synthetic demo)
 
 The repository intentionally contains no personal photographs, notes, locations, embeddings or trained model files. A deterministic generator creates a small, clearly labeled demo with 144 synthetic illustrations, six events, fictional metadata and two travel sections. Its handcrafted vectors and labels are **not CLIP output or experimental evidence**; they serve only to exercise the application and training pipeline without private data or model downloads.
